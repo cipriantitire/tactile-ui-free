@@ -7,7 +7,8 @@ so 1,099 → 1,100 rolls the last three drums over together, right at the end of
 the units' turn. Most animated counters move every digit on its own, so
 nothing carries. This one does.
 
-Vanilla ES module and CSS, no dependencies, no build step. MIT.
+Vanilla ES module and CSS, no dependencies, no build step. TypeScript types
+included. MIT.
 
 **[Play with it →](https://tactileui.dev/objects/odometer)**
 
