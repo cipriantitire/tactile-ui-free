@@ -1265,7 +1265,7 @@ export class PullCord {
     root.dataset.state = 'asleep';
     root.setAttribute('role', 'switch');
     root.tabIndex = 0;
-    const layer = (cls) => { const c = document.createElement('canvas'); c.className = cls; c.setAttribute('aria-hidden', 'true'); return c; };
+    const layer = (cls) => { const c = document.createElement('canvas'); c.style.position = 'absolute'; c.className = cls; c.setAttribute('aria-hidden', 'true'); return c; };
     this.cvShadow = layer('pc-shadow');
     this.cvLight = layer('pc-light');
     this.cvLamp = layer('pc-lamp');
